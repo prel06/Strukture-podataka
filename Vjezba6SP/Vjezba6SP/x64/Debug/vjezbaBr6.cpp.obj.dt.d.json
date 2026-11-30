@@ -1,0 +1,31 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\prela\\desktop\\strupod\\vjezba6sp\\vjezbabr6.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\stdio.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt.h",
+            "c:\\visual studio\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime.h",
+            "c:\\visual studio\\vc\\tools\\msvc\\14.51.36231\\include\\sal.h",
+            "c:\\visual studio\\vc\\tools\\msvc\\14.51.36231\\include\\concurrencysal.h",
+            "c:\\visual studio\\vc\\tools\\msvc\\14.51.36231\\include\\vadefs.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_wstdio.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_stdio_config.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\stdlib.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_malloc.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_search.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\stddef.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_wstdlib.h",
+            "c:\\visual studio\\vc\\tools\\msvc\\14.51.36231\\include\\limits.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\string.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_memory.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_memcpy_s.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\errno.h",
+            "c:\\visual studio\\vc\\tools\\msvc\\14.51.36231\\include\\vcruntime_string.h",
+            "c:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_wstring.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

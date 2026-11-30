@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Vjezba6SP\\x64\\Debug\\vjezbaBr6.obj",
+            "outputs": [
+                "Vjezba6SP\\x64\\Debug\\vjezbaBr6.cpp.obj.dt.module.json",
+                "Vjezba6SP\\x64\\Debug\\vjezbaBr6.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
