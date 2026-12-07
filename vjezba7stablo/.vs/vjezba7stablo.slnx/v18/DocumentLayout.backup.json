@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\prela\\Desktop\\STRUPOD\\vjezba7stablo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C7F1E67-C4B2-425A-9375-1E0355E33005}|vjezba7stablo.vcxproj|C:\\Users\\prela\\Desktop\\STRUPOD\\vjezba7stablo\\Stablo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3C7F1E67-C4B2-425A-9375-1E0355E33005}|vjezba7stablo.vcxproj|solutionrelative:Stablo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Stablo.c",
+              "DocumentMoniker": "C:\\Users\\prela\\Desktop\\STRUPOD\\vjezba7stablo\\Stablo.c",
+              "RelativeDocumentMoniker": "Stablo.c",
+              "ToolTip": "C:\\Users\\prela\\Desktop\\STRUPOD\\vjezba7stablo\\Stablo.c",
+              "RelativeToolTip": "Stablo.c",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAAAMsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-07T22:28:28.777Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
